@@ -322,7 +322,7 @@ AI deciders and chance forks would use `ai_chance` and `random_list`. The weight
 
 | Step | Work | Evenings |
 |---|---|---|
-| 0 | In game, on v0.3. Pin the game to 1.13.11 before patch 1.15 ships on 22 October 2026 (Steam: Properties, Betas, or switch off automatic updates). Run the README's six first-evening checks. Add the probe and find an employment read. | 1 |
+| 0 | In game, on v0.4. Pin the game to 1.15.3 and CWE to `d473d04d1d` (Steam: switch off automatic updates; keep a local CWE copy). Run the README's six first-evening checks. Add the probe and find an employment read. | 1 |
 | 1 | `build.py` with roles, `all`, `rest` and `extends`, the two shared files, `bases/cwe.yaml` and the three shipped scenarios as YAML. Commit 1 reproduces the current files. Commit 2 generates the registration, the docs and the level matrix, and adds the test file and CI. | 1 |
 | 2 | GATE through section 5. Run it against a control and read both through the probe. | 1 |
 
@@ -335,7 +335,7 @@ Later, in the order scenarios ask: SA with groups, raw effects, `announce` and t
 Risks:
 
 - Nothing has run in game. That is why step 0 comes first.
-- Patch 1.15 will likely break CWE for a while. The pin in step 0 and a local CWE copy keep the lab running.
+- The next game patch will likely break CWE for a while. The pin in step 0 and a local CWE copy keep the lab running.
 - The probe may not be able to print numbers or read employment. Without it, `expect` rows cannot be checked.
 - The level judgement. Two authors can place one source a level apart. A written reason exposes the choice and does not settle it.
 - A model draft can invent a citation. The `--sources` check catches a `cite` that is not in the text. Only the hand review can tell whether the passage supports the step.
