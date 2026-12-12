@@ -2,7 +2,7 @@
 
 AGI Lab runs on the Cold War Era mod (CWE). This page answers one question: should it also run on Tech & Res (T&R), and how.
 
-Nothing on this page ran in the game. Every claim comes from files and web pages read on 2026-10-05. Nothing it proposes is built.
+Nothing on this page ran in the game. Every claim comes from files and web pages read on 2026-10-05, when AGI Lab targeted game 1.13.11. Nothing it proposes is built. AGI Lab v0.4 has since moved to game 1.15.3 and CWE `d473d04d1d` ([design.md, decision 10](design.md)); the Tech & Res findings below have not been rechecked on 1.15.
 
 | What | Version read |
 |---|---|

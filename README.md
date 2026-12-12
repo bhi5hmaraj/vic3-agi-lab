@@ -6,7 +6,7 @@ Victoria 3 then works out who loses jobs and what happens to wages and living st
 
 It is a lab for building intuition, not a forecast.
 
-**Status: v0.3, not yet tested in game.** Every engine construct is copied from a pattern CWE itself uses, `tools/lint.py` passes, and two adversarial reviews have been applied (see [CHANGELOG.md](CHANGELOG.md)). The in-game checks are listed under "First evening" below.
+**Status: v0.4, not yet tested in game.** v0.4 moves the mod to game 1.15.3 and current CWE; nothing in the mod's scripts had to change. Every engine construct is copied from a pattern CWE itself uses, `tools/lint.py` passes, and two adversarial reviews have been applied (see [CHANGELOG.md](CHANGELOG.md)). The in-game checks are listed under "First evening" below.
 
 ## How the shock works
 
@@ -16,11 +16,11 @@ The level tables are in [docs/scenarios.md](docs/scenarios.md).
 
 ## Install
 
-1. Victoria 3 **1.13.11** (Steam, Mac or PC). Patch 1.15 (22 Oct 2026) will likely break CWE for a while.
-2. Get CWE at commit `fd5cb37909`, its last 1.13 build, and install it as a local mod. Do not use the Workshop item, which now targets the 1.14 beta:
+1. Victoria 3 **1.15.3** (Steam, Mac or PC). To keep it there, turn off automatic updates in Steam, or pick the 1.15 branch under Properties, Betas once a newer patch ships.
+2. Get CWE at commit `d473d04d1d` (12 Dec 2026, built for 1.15.3) and install it as a local mod. The Workshop item targets the same game version, but CWE pushes several updates a day, so a local copy keeps the base fixed under your saves and makes runs comparable:
    ```bash
    cd ~/Documents/Paradox\ Interactive/Victoria\ 3/mod
-   curl -L https://codeload.github.com/settintotrieste/Victoria-3-Cold-War-Era-Mod-CWE/tar.gz/fd5cb37909 | tar xz
+   curl -L https://codeload.github.com/settintotrieste/Victoria-3-Cold-War-Era-Mod-CWE/tar.gz/d473d04d1d | tar xz
    ```
 3. Clone this repo into the same folder:
    ```bash

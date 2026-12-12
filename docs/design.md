@@ -49,7 +49,7 @@ The main risk is the "mirror problem": a lab that only echoes what you put in. V
 | Tech & Res | about 29 techs in its last two eras | AI, data and processor goods; robot job cuts | active, 1.13 | 1836 start: 119 or more game years before the shock. Planned as a second base, see [bases.md](bases.md) |
 | UNIPOLAR (1992 start) | vanilla eras 1-5, compressed | AI service production methods (e.g. clerks -2835) | Steam build broken on 1.13.10+ | best realism, but broken and runs out of tech |
 | New Millennium / vic3-modern-2000 | vanilla | none | stale / not playable | the only 2000 starts, and neither works |
-| **CWE (1950 start)** | **about 130 techs in eras 6-10 (labelled 2000-2099)** | **automation production methods, tiers 0-10, each cutting jobs for a specific pop type** | **active; the 1.13 build is pinned** | **chosen** |
+| **CWE (1950 start)** | **about 130 techs in eras 6-10 (labelled 2000-2099)** | **automation production methods, tiers 0-10, each cutting jobs for a specific pop type** | **active; a 1.15.3 build is pinned** | **chosen** |
 
 CWE gives the lab a modern economy to shock: a large service sector split into basic, middle and advanced services, modern industry, welfare laws and a 1950 world. Its weaknesses are an early-stage mod, frequent patch churn and a 1950 start.
 
@@ -146,7 +146,9 @@ Victoria 3 can't run in CI, so the repo checks what it can statically:
 
 ### 10. Pinning
 
-Game 1.13.11 plus CWE commit `fd5cb37909` (2026-08-30, the last 1.13 build). CWE master now targets the 1.14 beta, and patch 1.15 ships on 2026-10-22. Keep a local copy of CWE and unsubscribe from the Workshop item, so an auto-update can't change the base under your saves.
+Game 1.15.3 plus CWE commit `d473d04d1d` (2026-12-12, built for 1.15.3). Until v0.3 the pin was game 1.13.11 and CWE `fd5cb37909`, its last 1.13 build. Keep a local copy of CWE and unsubscribe from the Workshop item: CWE pushes several updates a day, and an auto-update would change the base under your saves.
+
+The 1.15.3 port was checked against the base game's 1.15.3 files ([V3-Vanilla-Extract](https://github.com/settintotrieste/V3-Vanilla-Extract) at `320885dbc1`) and CWE at `d473d04d1d`. The six base-game modifier keys the levels use are still defined. The base game still lacks the farm and ranch types, and CWE does not add them, so this mod's definitions neither go missing nor clash. `on_monthly_pulse` still has no root scope. The game-rule format, the events' fields and every effect and trigger used here still appear in the base game. The building groups, the USA, PRC and CHI tags and the two event pictures (`southamerica_factory_opening`, `unspecific_factory_closed`, CWE media aliases) exist in CWE.
 
 ### 11. Out of scope for now
 

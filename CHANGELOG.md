@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.4
+
+Moves the mod from game 1.13.11 to game 1.15.3, and from CWE `fd5cb37909` to CWE `d473d04d1d` (12 Dec 2026, built for 1.15.3). No script changed: every key, trigger, effect and file format the mod uses was checked against the base game's 1.15.3 files and current CWE (see [design.md, decision 10](docs/design.md)).
+
+- `supported_game_version` is now `1.15.*`.
+- The README installs CWE at the new commit and says how to keep the game on 1.15.3.
+- `tools/lint.py` passes, with and without `--cwe` against CWE `d473d04d1d`.
+- Still not run in game.
+
 ## v0.3
 
 A second review checked v0.2: the new mechanism, the schedules against the sources, and the docs against the code. Twenty findings survived a skeptic. This version applies them.

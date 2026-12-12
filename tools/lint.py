@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BOM = b"\xef\xbb\xbf"
 LOC_PATH = ROOT / "localization/english/agi_l_english.yml"
 # Modifier types the game defines, checked against vanilla's
-# common/modifier_type_definitions. Any other key must be defined by this mod,
+# common/modifier_type_definitions (1.13.10, and again for 1.15.3). Any other key must be defined by this mod,
 # or the engine drops it with an "Unknown modifier type" error.
 VANILLA_MODIFIER_TYPES = {
     "building_group_bg_service_employee_mult", "building_group_bg_service_throughput_add",
